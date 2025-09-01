@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANGAMING IOROID</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .tab-button.active {
+            background-color: #2563eb;
+            color: white;
+        }
+        .card {
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .download-btn {
+            transition: all 0.3s ease;
+        }
+        .download-btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <header class="text-center mb-12">
+            <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="ANGAMING IOROID Logo" class="h-20 mx-auto mb-4 rounded-full">
+            <h1 class="text-4xl font-bold text-blue-700 mb-2">ANGAMING IOROID</h1>
+            <p class="text-gray-600">Download your digital signature certificates with ease</p>
+        </header>
+
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
+            <!-- Tab Navigation -->
+            <div class="flex border-b border-gray-200">
+                <button class="tab-button active px-6 py-3 font-medium text-sm rounded-t-lg" data-tab="esign">
+                    <i class="fas fa-signature mr-2"></i> ESign
+                </button>
+                <button class="tab-button px-6 py-3 font-medium text-sm" data-tab="certificates">
+                    <i class="fas fa-certificate mr-2"></i> CERTIFICATES
+                </button>
+                <button class="tab-button px-6 py-3 font-medium text-sm" data-tab="dns">
+                    <i class="fas fa-server mr-2"></i> DNS
+                </button>
+                <button class="tab-button px-6 py-3 font-medium text-sm" data-tab="ksign">
+                    <i class="fas fa-key mr-2"></i> KSIGN
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="p-6">
+                <!-- ESign Tab Content -->
+                <div id="esign" class="tab-content active">
+                    <h2 class="text-2xl font-semibold mb-6 text-blue-700">ESign Downloads</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Card 1 - Naveed -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3 object-cover">
+                                <h3 class="text-xl font-semibold">ESign ✅ Naveed</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for Naveed</p>
+                            <a href="https://authtool.app/app-store/EXAMPLE123" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign GLOBAL TAKEOFF, INC</h3>
+                            </div>
+                            <p class="text-blue-600 mb-4">Digital signature for GLOBAL TAKEOFF, INC</p>
+                            <a href="https://authtool.app/app-store/QWclbgzuwo" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign Tianjin University of Commerce</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for Tianjin University of Commerce</p>
+                            <a href="https://authtool.app/app-store/qXP3O3B6Uz" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign BMW Brilliance Automotive Ltd</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for BMW Brilliance Automotive Ltd</p>
+                            <a href="https://authtool.app/app-store/7OqxDPVpw3" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign VIETNAM JOINT STOCK COMMERCIAL BANK FOR INDUSTRY AND TRADE</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for VIETNAM JOINT STOCK COMMERCIAL BANK</p>
+                            <a href="https://authtool.app/app-store/ZIorJs2LAG" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign VIETTEL GROUP</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for VIETTEL GROUP</p>
+                            <a href="https://authtool.app/app-store/TeAGKeeN2U" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign CHIBA INSTITUTE OF TECHNOLOGY</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for CHIBA INSTITUTE OF TECHNOLOGY</p>
+                            <a href="https://authtool.app/app-store/AKaZs3fFEw" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 7 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign Beijing Esensoft Co., Ltd</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for Beijing Esensoft Co., Ltd</p>
+                            <a href="https://authtool.app/app-store/dSxZpamYgC" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign NREH ESTATE INFORMATION TECHNOLOGY CO.,LTD</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for NREH ESTATE INFORMATION TECHNOLOGY</p>
+                            <a href="https://authtool.app/app-store/AhYoj6EyAB" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 9 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign China Railway Eryuan Engineering Group Co., Ltd.</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for China Railway Eryuan Engineering Group</p>
+                            <a href="https://authtool.app/app-store/GIiU5WnlfU" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 10 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign EEO Education ltd</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for EEO Education ltd</p>
+                            <a href="https://authtool.app/app-store/CIQ9r5HkSy" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 11 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign TCL household Appliance Marketing Co., LTD</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for TCL household Appliance Marketing</p>
+                            <a href="https://authtool.app/app-store/a2bulh1WYy" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 12 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign Wuling Power Corporation</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for Wuling Power Corporation</p>
+                            <a href="https://authtool.app/app-store/iQcmyA0SG9" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                        <!-- Card 13 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <div class="flex items-center mb-2">
+                                <img src="https://khoindvn.io.vn/img/pf/profile-pic.png" alt="Profile" class="w-10 h-10 rounded-full mr-3">
+                                <h3 class="text-xl font-semibold">ESign GAC TOYOTA MOTOR CO.,LTD</h3>
+                            </div>
+                            <p class="text-gray-600 mb-4">Digital signature for GAC TOYOTA MOTOR CO.,LTD</p>
+                            <a href="https://authtool.app/app-store/DZqt13Bmy4" class="download-btn inline-block bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Download
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Certificates Tab Content -->
+                <div id="certificates" class="tab-content">
+                    <h2 class="text-2xl font-semibold mb-6 text-blue-700">Certificate Downloads</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Certificate 1 - Naveed Ahmed Kalro -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <h3 class="text-xl font-semibold mb-2">Naveed Ahmed Kalro Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for Naveed Ahmed Kalro</p>
+                            <a href="https://www.mediafire.com/file/9gihqy4tsknkfbi/Naveed+Ahmed+Kalro.zip/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 2 - GLOBAL TAKEOFF -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <h3 class="text-xl font-semibold mb-2">GLOBAL TAKEOFF, INC Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for GLOBAL TAKEOFF, INC</p>
+                            <a href="https://www.mediafire.com/file/pxu30hm6tsqsqd4/GLOBAL+TAKEOFF,+INC.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 2 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">GAC TOYOTA MOTOR CO.,LTD Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for GAC TOYOTA MOTOR CO.,LTD</p>
+                            <a href="https://www.mediafire.com/file/9b4ktynm9no4uqo/GAC+TOYOTA+MOTOR+CO.,LTD.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 3 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">Beijing Esensoft Co., Ltd. Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for Beijing Esensoft Co., Ltd.</p>
+                            <a href="https://www.mediafire.com/file/zd2ec5xzz9lv67k/Beijing+Esensoft+Co.,+Ltd..esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 4 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">NREH ESTATE INFORMATION TECHNOLOGY CO.,LTD. Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for NREH ESTATE INFORMATION TECHNOLOGY</p>
+                            <a href="https://www.mediafire.com/file/4n6pab1nfvgobvq/NREH+ESTATE+INFORMATION+TECHNOLOGY+CO.,LTD..esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 5 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">Tianjin University of Commerce Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for Tianjin University of Commerce</p>
+                            <a href="https://www.mediafire.com/file/nl6vzz0j35kvq56/Tianjin+University+of+Commerce.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 6 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">TCL household Appliance Marketing Co., LTD Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for TCL household Appliance Marketing</p>
+                            <a href="https://www.mediafire.com/file/j9rxvg5b1z85t9f/TCL+household+Appliance+Marketing+Co.,+LTD.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 7 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">CHIBA INSTITUTE OF TECHNOLOGY Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for CHIBA INSTITUTE OF TECHNOLOGY</p>
+                            <a href="https://www.mediafire.com/file/g7whuq4k3uge1ja/CHIBA+INSTITUTE+OF+TECHNOLOGY.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 8 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">Wuling Power Corporation Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for Wuling Power Corporation</p>
+                            <a href="https://www.mediafire.com/file/w2d38fawjgw0dsj/Wuling+Power+Corporation.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 9 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">VIETTEL GROUP Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for VIETTEL GROUP</p>
+                            <a href="https://www.mediafire.com/file/x5b8vz08prf624f/VIETTEL+GROUP.esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 10 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500">
+                            <h3 class="text-xl font-semibold mb-2">China Railway Eryuan Engineering Group Co., Ltd. Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for China Railway Eryuan Engineering Group</p>
+                            <a href="https://www.mediafire.com/file/kbz79zy9djxv0lr/China+Railway+Eryuan+Engineering+Group+Co.,+Ltd..esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 11 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">EEO Education Ltd. Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for EEO Education Ltd.</p>
+                            <a href="https://www.mediafire.com/file/86b31d28cbo3847/EEO+Education+Ltd..esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 12 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">Beijing Esensoft Co., Ltd. Certificate (Duplicate)</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for Beijing Esensoft Co., Ltd.</p>
+                            <a href="https://www.mediafire.com/file/zd2ec5xzz9lv67k/Beijing_Esensoft_Co.%252C_Ltd..esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+
+                        <!-- Certificate 13 -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">BMW Brilliance Automotive Ltd. Certificate</h3>
+                            <p class="text-gray-600 mb-4">Digital certificate for BMW Brilliance Automotive Ltd.</p>
+                            <a href="https://www.mediafire.com/file/ohp96evewbmsycy/BMW_Brilliance_Automotive_Ltd..esigncert/file" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-certificate mr-2"></i> Download Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DNS Tab Content -->
+                <div id="dns" class="tab-content">
+                    <h2 class="text-2xl font-semibold mb-6 text-blue-700">DNS Configuration</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- DNS Profile Card -->
+                        <div class="card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-600">
+                            <h3 class="text-xl font-semibold mb-2">Install DNS Profile</h3>
+                            <p class="text-gray-600 mb-4">Configuration profile for DNS settings</p>
+                            <a href="https://tinyurl.com/5py6ts5a" class="download-btn inline-block bg-blue-700 hover:bg-blue-800 text-white px-4 py-2 rounded-md">
+                                <i class="fas fa-download mr-2"></i> Install Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ksign Tab Content -->
+                <div id="ksign" class="tab-content">
+                    <h2 class="text-2xl font-semibold mb-6 text-blue-700">Ksign</h2>
+                    <div class="text-center py-12">
+                        <h3 class="text-3xl font-bold text-gray-700">COMING SOON!</h3>
+                        <p class="text-gray-500 mt-4">This feature is currently under development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-12 text-center text-gray-500 text-sm">
+            <p>© 2023 ANGAMING IOROID. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Tab switching functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons and content
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Add active class to clicked button and corresponding content
+                    this.classList.add('active');
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
